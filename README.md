@@ -1,43 +1,21 @@
-# Hi there, I'm Rev1le! 👋
+# Babich Roman
+Full-Stack Developer
 
-I'm a 23-year-old **Full-Stack Developer** passionate about building robust web applications and exploring new technologies.  
-Currently working with **PHP (Laravel)** and **VueJS**, but also experienced in **Docker**, **Python**, and **Rust**.  
+## Professional Experience
+I have commercial experience with:
+- **UMMC-Navigator**
+- **Technovizor**
 
-🌍 Based somewhere between the digital world and the wild outdoors.
+## Technical Focus
+- **Frontend Architecture:** Specializing in Vue.js, TypeScript, and Three.js (LOD implementation, GPU resource management).
+- **Backend & Infrastructure:** PHP (Laravel), Python, and Docker for streamlined, reproducible workflows.
+- **Systems & Low-Level:** Rust (exploring virtual audio devices and system-level tasks).
+- **Styling & Performance:** CSS Modules, Lightning CSS, and strict browser resource management.
 
----
+## Beyond Code
+- **Photography:** Digital photography, focusing on composition and detail.
+- **Outdoors:** River expeditions and long forest walks to disconnect and reset.
 
-## 🔥 About Me
-
-- 💻 Love to craft solutions with **Laravel** & **VueJS**
-- 🐳 Docker enthusiast, always looking to optimize development workflows
-- 🦀 Enjoy experimenting with **Rust** and scripting with **Python**
-- 📸 **Digital photography** fan — capturing moments with my camera
-- 🛶 Fond of river trips and long walks in the forest
-
----
-
-## 🚀 Featured Projects
-
-- [big_file_to_parts](https://github.com/Rev1le/big_file_to_parts): Effortlessly split large files into manageable parts.
-- [idb-ref](https://github.com/Rev1le/idb-ref): Handy reference for IndexedDB usage.
-- [wild-cloud](https://github.com/Rev1le/wild-cloud): My journey into cloud-native adventures.
-- [chibivue](https://github.com/Rev1le/chibivue): Vue-inspired experiments and fun!
-
----
-
-## 🤝 Open to Collaboration!
-
-I'm always open to interesting projects, learning opportunities, and meeting new people in tech.  
-Want to collaborate or just chat? Reach me on **Telegram**: [@rev1le](https://t.me/rev1le)
-
----
-
-## 📫 Let's Connect!
-
-- GitHub: [Rev1le](https://github.com/Rev1le)
-- Telegram: [@rev1le](https://t.me/rev1le)
-
----
-
-> “Code, create, explore — repeat!” 🚀
+## Contact
+- **Telegram:** [@rev1le](https://t.me/rev1le)
+- **GitHub:** [Rev1le](https://github.com/Rev1le)
